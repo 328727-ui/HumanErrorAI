@@ -1,0 +1,52 @@
+
+record_id,employee_question,policy_topic
+1,"An employee needs to sign in to a work account from a new computer.",Account Access
+2,"A worker cannot remember the password for the company scheduling system.",Account Access
+3,"Someone wants to let a coworker use their account while they are away.",Account Access
+4,"An employee receives a request to approve a login they did not start.",Account Access
+5,"A worker is unsure whether the same password can be used for multiple work accounts.",Account Access
+6,"A new employee needs access to the company's shared online workspace.",Account Access
+7,"Someone notices that their work account is still signed in on an old computer.",Account Access
+8,"An employee wants to change the recovery email connected to a business account.",Account Access
+9,"A worker is having trouble completing the company's extra login verification step.",Account Access
+10,"A manager asks how to remove access for an employee who changed departments.",Account Access
+11,"An employee wants to send a customer list to a personal email account to finish work at home.",Data Handling
+12,"A worker needs to share a spreadsheet containing customer information with another department.",Data Handling
+13,"Someone finds an old folder containing business documents that are no longer needed.",Data Handling
+14,"An employee wants to upload company reports to an online storage service.",Data Handling
+15,"A worker needs to print a document containing private customer details.",Data Handling
+16,"Someone asks whether business records can be shared with an outside contractor.",Data Handling
+17,"An employee receives a file containing confidential company information from a coworker.",Data Handling
+18,"A worker wants to use customer information in a presentation for a meeting.",Data Handling
+19,"Someone needs to transfer business documents between two company departments.",Data Handling
+20,"An employee is unsure how long a digital file containing customer records should be kept.",Data Handling
+21,"A worker needs to install a new program on a company laptop.",Device Security
+22,"An employee notices that their work computer has not received recent software updates.",Device Security
+23,"Someone wants to connect a personal USB drive to a company computer.",Device Security
+24,"A worker plans to use a company laptop while traveling for work.",Device Security
+25,"An employee notices that a business tablet is missing from the equipment storage area.",Device Security
+26,"Someone needs to connect a company phone to a public wireless network.",Device Security
+27,"A worker receives a message saying that their computer software needs an update.",Device Security
+28,"An employee wants to use a personal laptop to complete a company assignment.",Device Security
+29,"A worker notices unusual pop-up messages appearing on a company computer.",Device Security
+30,"Someone needs to return an old company phone after receiving a replacement.",Device Security
+31,"An employee sees an unfamiliar visitor walking through the office workspace.",Physical Security
+32,"A worker notices that a restricted office door has been left open.",Physical Security
+33,"Someone wants to let a delivery worker enter an employee-only area.",Physical Security
+34,"An employee finds an office access card near the building entrance.",Physical Security
+35,"A worker needs to leave their desk while confidential paperwork is nearby.",Physical Security
+36,"Someone notices a person entering the building behind another employee.",Physical Security
+37,"An employee is unsure where visitors should wait before meeting staff.",Physical Security
+38,"A worker finds a company laptop left unattended in a public meeting room.",Physical Security
+39,"Someone notices that a storage room containing business equipment is unlocked.",Physical Security
+40,"An employee needs to leave the office with company documents for a meeting.",Physical Security
+41,"A worker receives an email asking them to confirm their company account details.",Incident Reporting
+42,"An employee accidentally sends a work document to the wrong recipient.",Incident Reporting
+43,"Someone notices several unexpected login notifications on their work account.",Incident Reporting
+44,"A worker receives an attachment they were not expecting from an unknown sender.",Incident Reporting
+45,"An employee discovers that a company device may have been lost outside the office.",Incident Reporting
+46,"A worker notices that a business website is displaying unusual error messages.",Incident Reporting
+47,"Someone receives a message claiming to be from the company technology department and requesting urgent action.",Incident Reporting
+48,"An employee realizes that a file containing private information may have been shared incorrectly.",Incident Reporting
+49,"A worker notices unfamiliar activity involving a shared company account.",Incident Reporting
+50,"An employee receives a suspicious message asking them to open an unfamiliar website.",Incident Reporting
